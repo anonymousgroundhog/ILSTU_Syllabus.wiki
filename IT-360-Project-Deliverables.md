@@ -47,21 +47,27 @@ A detailed report documenting your project must be included in the repository, p
 
 To maintain a clean and organized project, please follow this general folder structure within your repository:
 
-* `/your-project-name`
-* `--src/`
-* `-- main.py`
-* `-- module1.py`
-* `|-- (other source code files)`
-* `-- docs/`
-* `-- final_report.pdf`
-* `-- ... (any other supporting documents or images for the report)`
-* `-- data/`
-* `-- sample_evidence.dd`
-* `-- ... (any sample files your tool needs to run for a demo)`
-* `-- .gitignore`
-* `-- LICENSE`
-* `-- README.md` (Must contain project overview, setup instructions, and video link)
-* `-- requirements.txt` (List of Python packages or other dependencies)
+* **`/your-project-name`**
+  * `src/`
+  * `main.py`
+  * `module1.py`
+  * *(other source code files)*
+
+
+* `docs/`
+  * `final_report.pdf`
+  * *(any other supporting documents or images for the report)*
+
+
+* `data/`
+  * `sample_evidence.dd`
+  * *(any sample files your tool needs to run for a demo)*
+
+
+* `.gitignore`
+  * `LICENSE`
+  * `README.md` (Must contain project overview, setup instructions, and video link)
+  * `requirements.txt` (List of Python packages or other dependencies)
 
 ---
 
