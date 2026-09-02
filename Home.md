@@ -9,6 +9,8 @@ To run the virtual environment for the syllabus run the following:
 python3 -m http.server
 ```
 
+# AI Use
+* [Don't Use Al to Paraphrase Until You Watch This](https://www.youtube.com/watch?v=U6JuSsHmvdY)
 
 # IT 360 Class Notes
 [Chapter 1 Whiteboard](https://canva.link/cqh2bp2daztbuw6)
