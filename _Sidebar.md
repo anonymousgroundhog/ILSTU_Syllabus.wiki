@@ -9,7 +9,8 @@
 * [MITRE](https://mitre-attack.github.io/attack-navigator/)
 * [CVSS Calc](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator)
 ---
-
+# AI
+* [AI Sushi Server](Sushi-AI-Server)
 # IT 360
 * [Syllabus](IT-360-Syllabus)
 
