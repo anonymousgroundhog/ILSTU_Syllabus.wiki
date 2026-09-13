@@ -18,6 +18,6 @@
 
    a. Use the API key with any OpenAI-compatible client software, similar to this:
 
-      i. curl -H "Authorization: Bearer `YOUR_API_KEY` [http://sushi.it.ilstu.edu:8080/api/modelsLinks to an external site.](http://sushi.it.ilstu.edu:8080/api/models) 
+      i. curl -H "Authorization: Bearer `YOUR_API_KEY` [http://sushi.it.ilstu.edu:8080/api/models](http://sushi.it.ilstu.edu:8080/api/models) 
 
       ii. https://docs.openwebui.com/getting-started/api-endpoints/
