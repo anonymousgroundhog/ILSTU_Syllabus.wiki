@@ -8,6 +8,7 @@
 ## Tools
 * [MITRE](https://mitre-attack.github.io/attack-navigator/)
 * [CVSS Calc](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator)
+* [Armitage](Armitage)
 ---
 # AI
 * [AI Sushi Server](Sushi-AI-Server)
