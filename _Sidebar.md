@@ -20,3 +20,4 @@
 
 ## Tools
 * [Data Recovery Lab (Ch. 6)](https://github.com/anonymousgroundhog/Data_Recovery_Lab)
+* [Windows Forensics Lab (Ch. 8)](https://github.com/anonymousgroundhog/Windows_Forensics_Lab)
