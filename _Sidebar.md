@@ -17,3 +17,6 @@
 
 ## Project
 * [Project Deliverables](IT-360-Project-Deliverables)
+
+## Tools
+* [Data Recovery Lab (Ch. 6)](https://github.com/anonymousgroundhog/Data_Recovery_Lab)
