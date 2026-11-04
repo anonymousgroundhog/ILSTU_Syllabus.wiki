@@ -18,4 +18,5 @@ python3 -m http.server
 
 # IT 360 Simulators
 * [Data Recovery Lab (Ch. 6)](https://github.com/anonymousgroundhog/Data_Recovery_Lab) – interactive browser labs for FAT/NTFS undelete, the Recycle Bin, Ext inodes, grep/extundelete/Scalpel, file carving and damaged media. Clone it, then run `npm start`.
+* [Incident Response Lab (Ch. 7)](https://github.com/anonymousgroundhog/Incident_Response_Lab) – interactive browser labs for incident vs. disaster and the BIA (MTD, RTO, RPO), SLE/ALE, BCP/DRP and NIST 800-34, a CVSS 3.1 calculator, DREAD, an RMON postmortem, MSD/MPE (HW 1), fishbone root-cause analysis, backups and Grandfather-Father-Son rotation, and an incident response tabletop. Clone it, then run `npm start`.
 * [Windows Forensics Lab (Ch. 8)](https://github.com/anonymousgroundhog/Windows_Forensics_Lab) – interactive browser labs built around one seized-laptop case: boot process, process inspection, memory capture, pagefile/hiberfil and shadow copies, a live-response terminal (Sysinternals + PowerShell), event log tampering, a Registry explorer (USB, Wi-Fi, UserAssist, BAM), execution artifacts and a case report. Clone it, then run `npm start`.
