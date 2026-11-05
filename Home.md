@@ -12,6 +12,9 @@ python3 -m http.server
 # AI Use
 * [Don't Use Al to Paraphrase Until You Watch This](https://www.youtube.com/watch?v=U6JuSsHmvdY)
 
+# IT 359 & IT 360 Simulators
+* [Git CLI Simulator](https://github.com/anonymousgroundhog/Git_CLI_Simulator) – safe, sandboxed terminal for practicing the git command line, with guided lessons and a free-play mode. Needs Node.js 18+. Clone it, then run `npm start`.
+
 # IT 360 Class Notes
 [Chapter 1 Whiteboard](https://canva.link/cqh2bp2daztbuw6)
 [Chapter 1 Talking Points](https://docs.google.com/document/d/19hebtIhB5SO2kfY0QhT853LCOxgZ3cCVNP9mXkmPmQY/edit?usp=sharing)
