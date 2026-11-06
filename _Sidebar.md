@@ -10,6 +10,9 @@
 * [CVSS Calc](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator)
 * [Armitage](Armitage)
 * [Git CLI Simulator](https://github.com/anonymousgroundhog/Git_CLI_Simulator)
+
+## Game
+* [IT 359 Game](https://github.com/anonymousgroundhog/IT_359_Game/tree/game-mvp)
 ---
 # AI
 * [AI Sushi Server](Sushi-AI-Server)
@@ -24,3 +27,6 @@
 * [Data Recovery Lab (Ch. 6)](https://github.com/anonymousgroundhog/Data_Recovery_Lab)
 * [Incident Response Lab (Ch. 7)](https://github.com/anonymousgroundhog/Incident_Response_Lab)
 * [Windows Forensics Lab (Ch. 8)](https://github.com/anonymousgroundhog/Windows_Forensics_Lab)
+
+## Game
+* [Digital Forensics Game](https://github.com/anonymousgroundhog/Digital_Forensics_Game)
