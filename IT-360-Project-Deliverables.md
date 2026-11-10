@@ -11,7 +11,8 @@ Submission Guidelines
 * Your entire project will be submitted as a single link to a public GitHub repository.
 * You must add your instructor as a collaborator to the repository before the deadline.
 * No other submission methods will be accepted.
-* The repository must contain three core components: the programming project, a detailed written report, and a video presentation.
+* The repository must contain three core components: the programming project, a detailed written report, and a PDF copy of your presentation slides.
+* The presentation is delivered **in person, in class**. Every student must present; a student who is absent on presentation day receives a zero for the presentation.
 
 ---
 
@@ -34,12 +35,48 @@ A detailed report documenting your project must be included in the repository, p
 * **Results (8 points):** Provide a clear outline of the results your tool produces. Include sample outputs, screenshots, or generated reports.
 * **Lessons Learned & Conclusion (15 points):** Conclude your report with a section on lessons learned. This section should detail what did and didn't work during your project development and what you would do differently in the future.
 
-### 3. Video Presentation (30 Points)
+### 3. In-Class Presentation (30 Points)
 
-* You will record a 10-15 minute video presentation of your project.
-* Upload the video to a streaming service (like YouTube or Vimeo as an unlisted video) and include the link in your repository's README.md file.
-* **Content & Clarity (15 points):** The presentation should clearly explain the project's purpose, functionality, and results in a professional manner.
-* **Tool Demonstration (15 points):** You must include a live demonstration of your tool in action, walking through its features and showing the output.
+> **Important change:** The final project presentation is delivered **in person, in class**. A recorded video is **no longer accepted** and will not be graded.
+
+#### Attendance Requirement — Read Carefully
+
+* **Every student must present in class.** If you work in a group, each group member must be present and must speak during the group's presentation.
+* **A student who is not present for their presentation receives a zero (0/30) for the presentation component.** There is no recorded, remote, or make-up option.
+* The presentation grade is **individual**. One member's absence does not lower the grade of the members who present, and a group cannot present "on behalf of" a missing member.
+* Arrive **before class starts** on presentation day. Groups present in the order announced by the instructor, and you are expected to stay for and respect your classmates' presentations.
+
+#### Format & Timing
+
+* **Length:** 10–15 minutes per group, followed by a few minutes of questions from the instructor and class.
+* **Speaking time:** Divide the time so that **each member presents a meaningful portion** (e.g., problem/background, architecture and code, live demo, results). Each student should be able to answer questions about the part they presented.
+* **Slides:** Prepare a short slide deck (roughly 8–12 slides). Add a PDF copy of your slides to the `docs/` folder of your repository **before** presentation day.
+* **Equipment:** Test your laptop, display adapter (HDMI/USB-C), and any software on the classroom setup beforehand. Technical problems on the day are not an excuse for a missing demo — have a backup plan (see below).
+
+#### Required Content
+
+Your presentation must cover:
+
+1. **Introduction & Problem** — What problem does your project address, and why does it matter?
+2. **Architecture & Key Code** — A brief walkthrough of how the tool is designed and the most important parts of the code. Do not read code line-by-line.
+3. **Live Demonstration** — Run your tool **live** in front of the class, walking through its main features and showing real output.
+4. **Results & Conclusions** — What your tool produces, how well it works, its limitations, and what you learned / would do differently.
+
+#### Demo Backup Plan
+
+Live demos can fail. Bring a backup: screenshots or a short screen recording of the tool working, embedded in your slides. Use it **only** if the live demo fails — showing the backup in place of a working live demo will reduce your demonstration score.
+
+#### Professionalism
+
+* Dress and speak as you would for a professional briefing.
+* Rehearse as a group and practice your timing; going significantly under or over time will cost points.
+* Be ready to answer questions about your design decisions, the tools/libraries you chose, and any limitations.
+
+#### Presentation Grading (30 Points, graded per student)
+
+* **Content & Clarity (15 points):** The student clearly and professionally explains their portion of the project (purpose, design, results) within the time limit.
+* **Tool Demonstration (15 points):** The live demonstration works and effectively shows the tool's core functionality and output; the student can answer questions about it.
+* **Absent on presentation day:** 0/30.
 
 ---
 
@@ -56,6 +93,7 @@ To maintain a clean and organized project, please follow this general folder str
 
 * `docs/`
   * `final_report.pdf`
+  * `presentation_slides.pdf`
   * *(any other supporting documents or images for the report)*
 
 
@@ -66,7 +104,7 @@ To maintain a clean and organized project, please follow this general folder str
 
 * `.gitignore`
   * `LICENSE`
-  * `README.md` (Must contain project overview, setup instructions, and video link)
+  * `README.md` (Must contain project overview and setup instructions)
   * `requirements.txt` (List of Python packages or other dependencies)
 
 ---
@@ -84,9 +122,10 @@ This rubric details how the final project will be evaluated. Each component will
 | **Written Report (45 pts)** |  |  |  |  |  |
 | Intro & Technical Details | Purpose is expertly defined. Technical explanation is thorough, insightful, and demonstrates a deep understanding of the concepts. | Purpose is clearly stated. Technical details are accurate and cover all necessary aspects of the implementation. | Purpose is unclear or poorly defined. Technical details are superficial or contain inaccuracies. | Purpose is not defined. Technical details are missing or fundamentally incorrect. | /22 |
 | Results & Lessons Learned | Results are clearly presented and analyzed. Lessons learned section offers deep, insightful reflection on the project's challenges and successes. | Results are presented clearly. Lessons learned section effectively discusses what worked and what didn't. | Results are confusing or incomplete. Lessons learned section is superficial or simply lists problems without reflection. | Results are missing or incomprehensible. Lessons learned section is absent. | /23 |
-| **Video Presentation (30 pts)** |  |  |  |  |  |
+| **In-Class Presentation (30 pts, per student)** |  |  |  |  |  |
 | Content & Clarity | Presentation is engaging, professional, and explains the project with exceptional clarity. The 10-15 minute time limit is used effectively. | Presentation is clear, covers all required points, and adheres to the time limit. | Presentation is difficult to follow, misses key points, or is significantly over/under the time limit. | Presentation is unclear, unprofessional, and fails to explain the project. | /15 |
 | Tool Demo | The demonstration is smooth, comprehensive, and effectively showcases the tool's full capabilities and outputs. | The demonstration is successful and clearly shows the tool's core functionality. | The demonstration is flawed, fails to show key features, or the tool crashes. | No demonstration is provided, or the tool does not work during the demo. | /15 |
+| Attendance | Student is present and presents their portion in class. | — | — | **Student absent on presentation day: 0/30 for the presentation.** | Required |
 | | **Total** |  |  |  |  | **/150** |
 
 ---
