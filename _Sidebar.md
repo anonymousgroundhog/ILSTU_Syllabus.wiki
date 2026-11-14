@@ -4,6 +4,7 @@
 
 ## Project
 * [Project Deliverables](IT-359-Project-Deliverables)
+* [Presentation Grading Sheet](IT-359-Presentation-Grading-Sheet)
 
 ## Tools
 * [MITRE](https://mitre-attack.github.io/attack-navigator/)
@@ -21,6 +22,7 @@
 
 ## Project
 * [Project Deliverables](IT-360-Project-Deliverables)
+* [Presentation Grading Sheet](IT-360-Presentation-Grading-Sheet)
 
 ## Tools
 * [Git CLI Simulator](https://github.com/anonymousgroundhog/Git_CLI_Simulator)

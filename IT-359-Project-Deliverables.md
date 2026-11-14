@@ -74,6 +74,8 @@ Live demos can fail. Bring a backup: screenshots or a short screen recording of 
 * **Tool Demonstration (15 points):** The live demonstration works and effectively shows the tool's core functionality and output; the student can answer questions about it.
 * **Absent on presentation day:** 0/30.
 
+The instructor will use the [IT 359 Presentation Grading Sheet](IT-359-Presentation-Grading-Sheet) during your presentation.
+
 ---
 
 ## Recommended GitHub Repository Structure
